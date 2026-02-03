@@ -1,0 +1,212 @@
+:root {
+  --primary: #6366f1; /* Kept a vibrant accent for the button */
+  --bg-light: #ffffff;
+  --card-bg: #f8fafc;
+  --input-bg: #ffffff;
+  --text-main: #1e293b;
+  --text-dim: #64748b;
+  --border-color: #e2e8f0;
+}
+
+.contact-container {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  background-color: var(--bg-light); /* Clean white background */
+  color: var(--text-main);
+  font-family: 'Inter', sans-serif;
+}
+
+.contact-content {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 80px;
+  max-width: 1100px;
+  width: 100%;
+}
+
+/* Info Section */
+.contact-info h2 {
+  font-size: 2.8rem;
+  font-weight: 800;
+  margin-bottom: 20px;
+  color: var(--text-main);
+  letter-spacing: -1px;
+}
+
+.contact-info p {
+  color: var(--text-dim);
+  line-height: 1.6;
+  font-size: 1.1rem;
+  margin-bottom: 40px;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+  color: var(--text-main);
+  font-weight: 500;
+}
+
+.info-item svg {
+  color: var(--primary); /* Icon pop */
+}
+
+/* Social Icons in Light Mode */
+.social-icon {
+  padding: 12px;
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  color: var(--text-main);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.social-icon:hover {
+  background: var(--primary);
+  color: white;
+  transform: translateY(-5px);
+  box-shadow: 0 10px 15px -3px rgba(99, 102, 241, 0.3);
+}
+
+/* Form Styling - Clean & Modern */
+.contact-form {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 32px;
+  border: 1px solid var(--border-color);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.04); /* Very soft shadow */
+}
+
+.input-group input, 
+.input-group textarea {
+  width: 100%;
+  padding: 18px;
+  background: var(--input-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  color: var(--text-main);
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.input-group input:focus, 
+.input-group textarea:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1);
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 18px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 16px;
+  font-weight: 600;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.submit-btn:hover {
+  background: #4f46e5;
+  transform: scale(1.02);
+}
+
+.success-toast {
+  position: fixed;
+  top: 80%;
+  left: 86%;
+  transform: translateX(-50%) translateY(-20px);
+
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  padding: 14px 22px;
+  min-width: 260px;
+
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+
+  border-radius: 999px;
+  border: 1px solid rgba(16, 185, 129, 0.25);
+
+  box-shadow:
+    0 10px 25px rgba(0, 0, 0, 0.08),
+    0 4px 10px rgba(16, 185, 129, 0.15);
+
+  animation: toast-enter 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  z-index: 9999;
+}
+
+/* Icon bubble */
+.toast-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+
+  background: linear-gradient(135deg, #10b981, #059669);
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-shadow:
+    0 4px 12px rgba(16, 185, 129, 0.4);
+}
+
+/* Text */
+.toast-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.toast-text strong {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #064e3b;
+}
+
+.toast-text span {
+  font-size: 0.8rem;
+  color: #065f46;
+  opacity: 0.9;
+}
+
+/* Entrance animation */
+@keyframes toast-enter {
+  0% {
+    opacity: 0;
+    transform: translateX(-50%) translateY(-30px) scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0) scale(1);
+  }
+}
+
+/* Mobile optimization */
+@media (max-width: 480px) {
+  .success-toast {
+    padding: 12px 18px;
+    min-width: auto;
+  }
+
+  .toast-text span {
+    font-size: 0.75rem;
+  }
+}
+

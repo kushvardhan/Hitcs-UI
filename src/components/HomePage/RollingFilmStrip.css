@@ -1,0 +1,76 @@
+.hero-visual-right {
+  perspective: 1200px;
+  height: 600px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.scene-3d {
+  position: relative;
+  width: 300px;
+  height: 100%;
+  transform-style: preserve-3d;
+  transform: rotateY(-15deg); /* Slight angle for depth */
+}
+
+.roll-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  cursor: grab;
+}
+
+.glass-panel {
+  width: 260px;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  backface-visibility: hidden; /* Important: don't show the back of the card */
+  transition: background 0.3s, border-color 0.3s;
+}
+
+.glass-panel:hover {
+  background: #ffffff;
+  border-color: var(--accent);
+}
+
+.panel-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 4px;
+}
+
+.icon-box {
+  width: 32px; height: 32px;
+  background: #f1f5f9;
+  border-radius: 8px;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--accent);
+}
+
+.panel-body {
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+.grid-overlay {
+  position: absolute;
+  inset: -20%;
+  background-image: 
+    linear-gradient(rgba(99, 102, 241, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(99, 102, 241, 0.05) 1px, transparent 1px);
+  background-size: 40px 40px;
+  transform: rotateX(70deg) translateZ(-300px);
+  z-index: -1;
+  mask-image: radial-gradient(circle, black, transparent 80%);
+}

@@ -1,0 +1,95 @@
+.showcase-wrapper {
+  position: relative;
+  width: 100%;
+  padding: 120px 0; /* More padding for bigger waves */
+  background: #ffffff;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.bg-graph-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.bg-graph-container svg {
+  width: 100%;
+  height: 100%;
+}
+
+.showcase-label {
+  position: relative;
+  z-index: 2;
+  font-size: 0.75rem;
+  font-weight: 900;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #64748b;
+  margin-bottom: 60px;
+}
+
+.marquee-container {
+  position: relative;
+  width: 100%;
+  z-index: 2;
+  cursor: grab;
+}
+
+
+.marquee-track {
+  display: flex;
+  gap: 32px;
+  width: max-content;
+  /* GPU Acceleration */
+  will-change: transform; 
+  cursor: grab;
+}
+
+.marquee-track:active {
+  cursor: grabbing;
+}
+
+.client-card {
+  width: 280px; /* Slightly wider for better logo presence */
+  height: 100px;
+  background: rgba(255, 255, 255, 0.196);
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  box-shadow: 0 10px 30px -10px rgba(0,0,0,0.05);
+  transition: all 0.3s ease;
+}
+
+.client-card:hover {
+  transform: translateY(-5px);
+  border-color: #6366f1;
+  box-shadow: 0 20px 40px -15px rgba(99, 102, 241, 0.2);
+}
+
+.client-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: none; /* CRYSTAL CLEAR */
+}
+
+/* Fades to make the marquee look high-end */
+.marquee-overlay {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 20%;
+  z-index: 5;
+  pointer-events: none;
+}
+.marquee-overlay.left { left: 0; background: linear-gradient(to right, #fff, transparent); }
+.marquee-overlay.right { right: 0; background: linear-gradient(to left, #fff, transparent); }
