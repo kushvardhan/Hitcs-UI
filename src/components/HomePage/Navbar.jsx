@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { 
   Menu, X, ChevronDown, Code, Cloud, Shield, 
   Smartphone, Database, LineChart, Briefcase, 
-  Users, Info, Phone, FileText 
+  Users, Info, Phone, FileText ,
 } from 'lucide-react';
 import './Navbar.css';
 
@@ -76,10 +76,15 @@ const handleMouseLeave = () => {
   </div>
 </div>
 
-          <a href="#clients" className="nav-item"><Users size={16} /> Clients</a>
-          <a href="#case-study" className="nav-item"><FileText size={16} /> Case Study</a>
-          <a href="#careers" className="nav-item"><Briefcase size={16} /> Careers</a>
-          <a href="#contact" className="nav-cta-btn">Contact Us</a>
+          <a href="/clients" className="nav-item"><Users size={16} /> Clients</a>
+          <a href="/case-study" className="nav-item"><FileText size={16} /> Case Study</a>
+          <a href="/careers" className="nav-item"><Briefcase size={16} /> Careers</a>
+<a
+  href="/contact"
+  className="nav-cta-btn flex items-center gap-2"
+>
+  Contact Us <Phone className="nav-phone-icon" />
+</a>
         </div>
 
         {/* Mobile Toggle */}

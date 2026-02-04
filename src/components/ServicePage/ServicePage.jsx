@@ -19,6 +19,7 @@ import {
   Globe
 } from 'lucide-react'
 import Header from './Header'
+import { CloudVisual, ConsultingVisual, CybersecurityVisual, DataAnalyticsVisual, WebDevVisual } from './VisualShare'
 
 /* ======================= SERVICES ======================= */
 
@@ -255,10 +256,11 @@ export default function ServicePage() {
               transition={{ duration: 0.4 }}
               className="h-full"
             >
-              {activeId === 'software' && <SoftwareSnapshot />}
-              {activeId === 'web' && <WebSnapshot />}
-              {activeId === 'cms' && <CMSSnapshot />}
-              {activeId === 'ecommerce' && <EcommerceSnapshot />}
+              {activeId === 'software' && <WebDevVisual />}
+              {activeId === 'web' && <CybersecurityVisual />}
+              {activeId === 'cms' && <CloudVisual />}
+              {activeId === 'ecommerce' && <DataAnalyticsVisual />}
+              {activeId === 'consultaion' &&  <ConsultingVisual/>}
             </motion.div>
           </AnimatePresence>
         </div>

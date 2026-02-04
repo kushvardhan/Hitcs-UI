@@ -53,7 +53,7 @@
   text-decoration: none;
   color: #1e293b;
   font-weight: 600;
-  font-size: 0.95rem;
+  font-size: 1.05rem;
   display: flex;
   align-items: center;
   gap: 6px;
@@ -188,4 +188,34 @@
   }
   .nav-menu.mobile-active { display: flex; }
   .mega-menu { display: none; } /* Simplify for mobile */
+}
+
+/* Adjust phone icon in nav CTA */
+.nav-phone-icon {
+  width: 18px;       /* Match icon size to text height */
+  height: 18px;
+  flex-shrink: 0;    /* Prevent it from shrinking */
+  color: inherit;    /* Keep same color as text */
+}
+
+/* Add a small gap if needed (already using gap-2 in flex) */
+.nav-cta-btn {
+  gap: 6px; /* ensures text and phone icon have good spacing */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #6366f1 0%, #3b82f6 100%);
+  color: white;
+  text-decoration: none;
+  padding: 10px 24px;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  box-shadow: 0 4px 15px rgba(99, 102, 241, 0.3);
+  transition: 0.3s ease;
+}
+
+.nav-cta-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(99, 102, 241, 0.4);
 }
