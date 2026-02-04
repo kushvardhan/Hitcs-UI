@@ -1,4 +1,4 @@
-import { useInView, useScroll, useTransform } from "framer-motion";
+import {motion, useInView, useScroll, useTransform } from "framer-motion";
 import {
   Award,
   Clock,

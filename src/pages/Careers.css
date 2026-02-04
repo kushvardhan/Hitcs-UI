@@ -670,9 +670,21 @@
     padding: 60px 5%;
   }
 
+  .careers-hero-title {
+    font-size: 2.5rem;
+  }
+
+  .careers-hero-desc {
+    font-size: 1rem;
+  }
+
   .hero-stats {
     flex-direction: column;
     gap: 24px;
+  }
+
+  .stat-value {
+    font-size: 2rem;
   }
 
   .positions-filters {
@@ -709,5 +721,71 @@
   .cta-secondary-btn {
     width: 100%;
     justify-content: center;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .position-card {
+    padding: 24px;
+  }
+
+  .benefit-card {
+    padding: 28px;
+  }
+}
+
+@media (max-width: 480px) {
+  .careers-hero,
+  .open-positions-section,
+  .benefits-section,
+  .culture-section,
+  .careers-cta-section {
+    padding: 50px 4%;
+  }
+
+  .careers-hero-title {
+    font-size: 2rem;
+  }
+
+  .hero-badge {
+    font-size: 0.75rem;
+    padding: 8px 16px;
+  }
+
+  .stat-value {
+    font-size: 1.8rem;
+  }
+
+  .section-title {
+    font-size: 1.75rem;
+  }
+
+  .careers-cta-card {
+    padding: 40px 24px;
+    border-radius: 24px;
+  }
+
+  .cta-heading {
+    font-size: 1.5rem;
+  }
+
+  .position-card {
+    padding: 20px;
+  }
+
+  .position-title {
+    font-size: 1.25rem;
+  }
+
+  .filter-btn {
+    padding: 8px 14px;
+    font-size: 0.8rem;
+  }
+
+  .apply-btn {
+    padding: 12px 20px;
+    font-size: 0.9rem;
   }
 }

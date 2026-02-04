@@ -1,4 +1,4 @@
-import { useInView } from "framer-motion";
+import { motion, useInView } from "framer-motion";
 import {
   ArrowRight,
   Award,

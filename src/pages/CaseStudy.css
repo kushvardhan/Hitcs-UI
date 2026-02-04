@@ -611,9 +611,21 @@
     padding: 60px 5%;
   }
 
+  .case-study-hero-title {
+    font-size: 2.5rem;
+  }
+
+  .case-study-hero-desc {
+    font-size: 1rem;
+  }
+
   .hero-metrics {
     flex-direction: column;
     gap: 24px;
+  }
+
+  .metric-value {
+    font-size: 2rem;
   }
 
   .featured-case-card {
@@ -642,5 +654,77 @@
 
   .industry-filter {
     justify-content: flex-start;
+    overflow-x: auto;
+    padding-bottom: 10px;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .case-title {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .case-study-hero,
+  .featured-cases-section,
+  .case-studies-grid-section,
+  .case-study-cta-section {
+    padding: 50px 4%;
+  }
+
+  .case-study-hero-title {
+    font-size: 2rem;
+  }
+
+  .hero-badge {
+    font-size: 0.75rem;
+    padding: 8px 16px;
+  }
+
+  .metric-value {
+    font-size: 1.8rem;
+  }
+
+  .section-title {
+    font-size: 1.75rem;
+  }
+
+  .case-study-cta-card {
+    padding: 40px 24px;
+    border-radius: 24px;
+  }
+
+  .cta-heading {
+    font-size: 1.5rem;
+  }
+
+  .featured-case-card {
+    padding: 24px;
+  }
+
+  .case-grid-card {
+    padding: 24px;
+  }
+
+  .case-title {
+    font-size: 1.25rem;
+  }
+
+  .industry-btn {
+    padding: 8px 16px;
+    font-size: 0.8rem;
+  }
+
+  .view-case-btn {
+    padding: 12px 24px;
+    font-size: 0.9rem;
+  }
+
+  .cta-action-button {
+    padding: 14px 28px;
+    font-size: 0.95rem;
   }
 }

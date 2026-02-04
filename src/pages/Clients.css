@@ -709,9 +709,21 @@
     padding: 60px 5%;
   }
 
+  .clients-hero-title {
+    font-size: 2.5rem;
+  }
+
+  .clients-hero-desc {
+    font-size: 1rem;
+  }
+
   .clients-hero-metrics {
     flex-direction: column;
     gap: 24px;
+  }
+
+  .metric-value {
+    font-size: 2rem;
   }
 
   .client-cta-card {
@@ -720,5 +732,85 @@
 
   .success-metrics {
     grid-template-columns: 1fr;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .stats-grid,
+  .testimonials-grid,
+  .industry-grid,
+  .success-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stat-card,
+  .testimonial-card,
+  .industry-card,
+  .success-card {
+    padding: 28px;
+  }
+}
+
+@media (max-width: 480px) {
+  .clients-hero,
+  .clients-stats-section,
+  .testimonials-section,
+  .industry-section,
+  .success-section,
+  .client-cta-section {
+    padding: 50px 4%;
+  }
+
+  .clients-hero-title {
+    font-size: 2rem;
+  }
+
+  .hero-badge {
+    font-size: 0.75rem;
+    padding: 8px 16px;
+  }
+
+  .metric-value {
+    font-size: 1.8rem;
+  }
+
+  .section-title {
+    font-size: 1.75rem;
+  }
+
+  .client-cta-card {
+    padding: 40px 24px;
+    border-radius: 24px;
+  }
+
+  .cta-heading {
+    font-size: 1.5rem;
+  }
+
+  .stat-card,
+  .testimonial-card,
+  .industry-card,
+  .success-card {
+    padding: 24px;
+  }
+
+  .stat-value {
+    font-size: 2rem;
+  }
+
+  .cta-action-button {
+    padding: 14px 28px;
+    font-size: 0.95rem;
+  }
+
+  .marquee-section {
+    padding: 40px 0;
+  }
+
+  .client-logo-card {
+    padding: 16px 24px;
+    min-width: 140px;
   }
 }
