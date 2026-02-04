@@ -1,12 +1,15 @@
-import { Routes, Route } from "react-router-dom";
-import Navbar from "./components/HomePage/Navbar";
+import { Route, Routes } from "react-router-dom";
 import Footer from "./components/HomePage/Footer";
+import Navbar from "./components/HomePage/Navbar";
 
+import "./App.css";
+import About from "./pages/About";
+import Careers from "./pages/Careers";
+import CaseStudy from "./pages/CaseStudy";
+import Clients from "./pages/Clients";
+import ContactPage from "./pages/Contact";
 import Home from "./pages/Home";
 import Service from "./pages/Service";
-import About from "./pages/About";
-import "./App.css";
-import ContactPage from "./pages/Contact";
 
 const App = () => {
   return (
@@ -18,9 +21,9 @@ const App = () => {
         <Route path="/services" element={<Service />} />
         <Route path="/about" element={<About />} />
         <Route path="/contact" element={<ContactPage />} />
-        {/* <Route path="/clients" element={<Clients/>} />
+        <Route path="/clients" element={<Clients />} />
         <Route path="/careers" element={<Careers />} />
-        <Route path="/case-study" element={<CaseStudy />} /> */}
+        <Route path="/case-study" element={<CaseStudy />} />
       </Routes>
 
       <Footer />
